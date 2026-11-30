@@ -1,0 +1,153 @@
+%% Contaval - Desarrollador/a Python y Odoo - Álvaro López Álvarez
+%% Compile with: lualatex main_contaval_es.tex
+%% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
+
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{blue}
+
+% Force both first and last name AND section headings to render in moderncv
+% blue (color1). Default banking on lualatex+MiKTeX leaves these black, which
+% looks inconsistent with the rest of the blue accent scheme.
+\renewcommand*{\firstnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
+\renewcommand*{\lastnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\usepackage{needspace}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,
+    urlcolor=blue,
+    pdftitle={Álvaro López Álvarez - CV},
+    pdfpagemode=FullScreen,
+}
+\usepackage[scale=0.80]{geometry}
+\usepackage{import}
+\usepackage{eso-pic}
+
+% personal data
+\name{Álvaro}{López Álvarez}
+\address{Valencia, España}{}{}
+\phone[mobile]{+34 640764553}
+\email{alvaro.lopez.dev@gmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/alvarolopez-dev}{LinkedIn}, \href{https://github.com/alerone}{GitHub}, \href{https://alerone.github.io/portfolio}{Portfolio}}
+
+% moderncv's banking style (head variant 3) does not wire up \photo at all -
+% it is silently ignored. Overlay the photo directly instead, anchored to the
+% page corner so it is independent of the centered banking header layout.
+\AddToShipoutPictureFG{%
+  \ifnum\value{page}=1
+    \AtPageUpperLeft{%
+      \hspace*{\dimexpr\paperwidth-2.3cm-1.3cm\relax}%
+      \raisebox{\dimexpr-1.3cm-2.3cm\relax}{\fboxsep0pt\fboxrule0.6pt\fcolorbox{color1}{white}{\includegraphics[width=2.3cm]{photo}}}%
+    }%
+  \fi
+}
+
+\begin{document}
+
+\makecvtitle
+
+\vspace{-4pt}
+\begin{center}
+{\Large\bfseries\color{color1}Desarrollador Python \textbar{} Aplicaciones de Negocio y Automatización}\\[3pt]
+{\normalsize\color{color2}Python \textbullet{} SQL/PostgreSQL \textbullet{} APIs REST \textbullet{} Spring Boot \textbullet{} Docker \textbullet{} Linux \textbullet{} React}
+\end{center}
+
+\vspace{2pt}
+\small{\textbf{Desarrollador Python con una base sólida de programación que aprende nuevas tecnologías construyendo con ellas.} He desarrollado y mantenido la Intranet corporativa del ITI, una aplicación interna de negocio (React, TypeScript), y he creado un agente en Python con LangGraph que automatiza decisiones de acceso a datos con SQL de solo lectura validado sobre PostgreSQL. Integro sistemas mediante APIs REST (Python/Flask, Spring Boot), trabajo en Linux a diario y uso herramientas de programación asistida por IA como Claude Code, probando y revisando todo lo que entrego. Máster en Ingeniería Informática (nota final 8,8/10), español y catalán nativos, inglés B2 certificado, residente en Valencia y disponible de inmediato.}
+
+\section{Competencias Clave}
+\vspace{1pt}
+\begin{itemize}
+
+\item \textbf{Python y Backend}: Python (Flask, LangChain, LangGraph), Java/Spring Boot, Go, desarrollo de APIs REST, OAuth 2.0/JWT, integración de APIs de terceros (API de Google Drive, API de Gemini, API de OpenAI)
+
+\item \textbf{Bases de Datos}: SQL, PostgreSQL, Firebase, Supabase
+
+\item \textbf{Linux y DevOps}: Linux como entorno diario de desarrollo, Docker, GitHub Actions, NeoVim
+
+\item \textbf{Frontend}: JavaScript/TypeScript, React, Vite, Tailwind CSS
+
+\item \textbf{Automatización e IA}: agentes LLM y pipelines RAG, automatización de procesos, programación agéntica con Claude Code
+
+\item \textbf{Prácticas}: Git, documentación técnica, pruebas (JUnit, Testcontainers)
+
+\end{itemize}
+
+\section{Experiencia Profesional}
+\vspace{3pt}
+\begin{itemize}
+
+\needspace{5\baselineskip}
+\item{\cventry{Feb 2026--Jun 2026}{Desarrollador I+D}{Instituto Tecnológico de Informática (ITI)}{Valencia, España}{}{\vspace{1pt}
+\begin{itemize}
+    \item Desarrollé un agente en Python con LangGraph que automatiza decisiones de acceso a datos: convierte preguntas en lenguaje natural en consultas SQL de solo lectura validadas sobre un esquema PostgreSQL de gobernanza de datos
+    \item Apliqué un diseño orientado a la seguridad: selección de esquema/tablas, generación estructurada de SQL, validación de la ejecución y reintento ante errores, para que los resultados sean fiables y revisables
+    \item Implementé mejoras basadas en LLM en un motor de búsqueda
+    \item Trabajé en una aplicación centrada en la gestión, gobernanza y soberanía de datos industriales
+\end{itemize}}}
+
+\vspace{3pt}
+
+\needspace{5\baselineskip}
+\item{\cventry{Feb 2024--Jun 2024}{Desarrollador Full-Stack (Prácticas)}{Instituto Tecnológico de Informática (ITI)}{Valencia, España}{}{\vspace{1pt}
+\begin{itemize}
+    \item Desarrollé y mantuve la aplicación corporativa de gestión de personal (Intranet), una aplicación interna de negocio para el personal del ITI
+    \item Implementé nuevas funcionalidades de frontend con React y TypeScript, mejorando la usabilidad interna
+    \item Colaboré en el desarrollo backend, asegurando la integración entre servicios
+\end{itemize}}}
+
+\end{itemize}
+
+\section{Proyectos Destacados}
+\vspace{1pt}
+\begin{itemize}
+
+\item \textbf{OAuth RSE} -- \textit{Python, Flask, Docker, API de Google Drive}: Gestor de tareas que implementa el flujo OAuth 2.0 Authorization Code con integración de la API de Google Drive.
+
+\item \textbf{Curso RAG} -- \textit{Python, FAISS, LangChain, API de OpenAI}: Pipeline completo de Retrieval-Augmented Generation construido desde cero con embeddings de Sentence-Transformers.
+
+\needspace{4\baselineskip}
+\item \textbf{AIDucate} -- \textit{Go, Gin, PostgreSQL, React, TypeScript, API de Gemini}: Plataforma SaaS impulsada por IA que genera planes de estudio y ejercicios personalizados. Backend REST con autenticación JWT y PostgreSQL; frontend React en Vercel, backend en Render. \textit{(En desarrollo)}
+
+\item \textbf{Plataforma de venta de entradas con Kafka y Spring Boot} -- \textit{Java, Spring Boot 3, Kafka, Testcontainers}: Microservicios orientados a eventos (reserva, pago, notificación, auditoría) con pruebas de integración.
+
+\item \textbf{CleanApp} -- \textit{React 19, TypeScript, Vite, Firebase}: Gestor gamificado de tareas del hogar para compañeros de piso, creado para resolver un problema real. Base de datos en tiempo real y autenticación, rotación algorítmica de tareas.
+
+\end{itemize}
+
+\section{Formación Académica}
+\vspace{1pt}
+\begin{itemize}
+
+\needspace{5\baselineskip}
+\item{\cventry{2024--2026}{Máster Universitario en Ingeniería Informática (MUIINF)}{Universitat Politècnica de València (UPV)}{Valencia, España}{}{\vspace{1pt}
+Finalizado (sep 2026), nota final 8,8/10. Temas: sistemas distribuidos, computación de altas prestaciones, ciberseguridad, sistemas empotrados.
+}}
+
+\vspace{3pt}
+
+\needspace{5\baselineskip}
+\item{\cventry{2020--2024}{Grado en Ingeniería Informática, itinerario de Ingeniería del Software}{Universitat Politècnica de València (UPV)}{Valencia, España}{}{\vspace{1pt}
+Nota media: 8,88/10. TFG: ``ValenMove -- Aplicación unificada de transporte público'' (calificación 9/10).
+}}
+
+\end{itemize}
+
+\section{Idiomas}
+\vspace{1pt}
+\begin{itemize}
+\item Español (nativo), catalán (nativo), inglés (B2 certificado, conversación fluida).
+\end{itemize}
+
+\section{Referencias}
+\vspace{1pt}
+\begin{itemize}
+\item{Disponibles a petición.}
+\end{itemize}
+
+\end{document}

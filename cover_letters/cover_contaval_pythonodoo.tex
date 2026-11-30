@@ -1,0 +1,52 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Cover Letter - Contaval, Desarrollador/a Python y Odoo
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[]{cover}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+
+\rfoot{Page \thepage \hspace{0pt}}
+\thispagestyle{empty}
+\renewcommand{\headrulewidth}{0pt}
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     TITLE NAME
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\namesection{}{\Huge{Álvaro López Álvarez}}{  \href{mailto:alvaro.lopez.dev@gmail.com}{alvaro.lopez.dev@gmail.com} | +34 640764553 |  \urlstyle{same}\href{https://www.linkedin.com/in/alvarolopez-dev}{LinkedIn}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     MAIN COVER LETTER CONTENT
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\currentdate{30 de noviembre de 2026}
+\lettercontent{Estimado equipo de Contaval:}
+
+\lettercontent{Me presento al puesto de Desarrollador/a Python y Odoo. Soy ingeniero informático (máster completado en la UPV, nota final 8,8) con una base sólida en Python y SQL y unos diez meses de experiencia en ITI (dos etapas), y busco un primer puesto estable en el área de Valencia donde crecer junto a un desarrollador con experiencia. Vuestra oferta describe justo ese entorno: acompañamiento cercano, revisiones de código y responsabilidad progresiva sobre lo que se entrega.}
+
+\lettercontent{Esto es lo que aporto:}
+
+{\raggedright\fontspec[Path = OpenFonts/fonts/raleway/]{Raleway-Medium}\fontsize{11pt}{13pt}\selectfont
+\begin{itemize}
+    \item \textbf{Python y automatización con IA:} en ITI desarrollé un agente en Python (LangGraph) que convierte preguntas en lenguaje natural en consultas SQL de solo lectura validadas sobre PostgreSQL, con reintento ante errores. Puedo aplicar ese mismo enfoque a la automatización de procesos internos.
+    \item \textbf{Aplicaciones de negocio y APIs:} mantuve y amplié la Intranet corporativa de ITI con React y TypeScript, y he integrado APIs REST externas (Google Drive con OAuth 2.0, Gemini) y construido servicios con Spring Boot (JPA, Testcontainers) y Go.
+    \item \textbf{Linux y Git a diario:} Linux es mi sistema habitual para programar, junto con Docker y Git. Uso Claude Code como apoyo en mi día a día, y reviso y pruebo todo lo que genera antes de darlo por bueno.
+\end{itemize}\par}
+\vspace{6pt}
+
+\lettercontent{No he trabajado con Odoo, MongoDB ni Next.js, y valoro que lo planteéis como formación práctica dentro del puesto. Aprendí Go y Spring Boot por mi cuenta mediante proyectos completos, y mi forma de abordar algo nuevo es leer el código existente, preguntar pronto cuando me bloqueo y documentar lo que aprendo. La nueva plataforma de venta online encaja con mi trabajo en React y TypeScript, y mantener módulos de procesos críticos exige probar y documentar cada cambio.}
+
+\lettercontent{Me gustaría hablar con vosotros y explicaros cómo razono ante un problema técnico nuevo.}
+
+\begin{flushright}
+% No trailing \\ inside \closing{} - cover.cls appends its own \\, and a
+% doubled break triggers "! LaTeX Error: There's no line here to end."
+\closing{Un saludo,}
+
+\signature{Álvaro López Álvarez}
+\end{flushright}
+\end{document}
