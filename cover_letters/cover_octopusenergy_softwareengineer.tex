@@ -1,0 +1,52 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Cover Letter - Octopus Energy Spain, Software Engineer
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[]{cover}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+
+\rfoot{Page \thepage \hspace{0pt}}
+\thispagestyle{empty}
+\renewcommand{\headrulewidth}{0pt}
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     TITLE NAME
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\namesection{}{\Huge{Álvaro López Álvarez}}{  \href{mailto:alvaro.lopez.dev@gmail.com}{alvaro.lopez.dev@gmail.com} | +34 640764553 |  \urlstyle{same}\href{https://www.linkedin.com/in/alvarolopez-dev}{LinkedIn}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     MAIN COVER LETTER CONTENT
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\currentdate{11 October 2026}
+\lettercontent{Dear Octopus Energy hiring team,}
+
+\lettercontent{I am applying for the Software Engineer role at Octopus Energy Spain. I have just completed my Master's in Computer Engineering, and I want to spend my first full-time role in a small cross-functional unit, building the internal tools and MVPs that your Operations, Marketing, Tech and Customer Support teams need. Octopus Energy Spain grew from 12 people in early 2022 to more than 500 in 2026, and a team changing that fast has workflows that good tools can improve. I am based in Valencia and available immediately.}
+
+\lettercontent{Here is how my experience maps to the work you describe:}
+
+{\raggedright\fontspec[Path = OpenFonts/fonts/raleway/]{Raleway-Medium}\fontsize{11pt}{13pt}\selectfont
+\begin{itemize}
+    \item \textbf{Internal tools for real users:} at ITI I developed and maintained the corporate Intranet, shipping React and TypeScript features that improved day-to-day usability for colleagues.
+    \item \textbf{APIs, SQL and automation:} I built a Python LangGraph agent that turns natural-language questions into validated, read-only SQL over PostgreSQL, and I have integrated external APIs such as the Google Drive API (OAuth 2.0) and the Gemini API.
+    \item \textbf{Side projects that solve specific problems:} CleanApp, a React and Firebase chore tracker I built for my own shared flat, and AIDucate, a full-stack SaaS with a Go backend and a React frontend deployed on Vercel and Render.
+\end{itemize}\par}
+\vspace{6pt}
+
+\lettercontent{I work best when the problem is open. With CleanApp I started from a real problem in my own flat and built a first version to solve it. I use Claude Code in that loop to prototype faster. I have written Python (Flask, LangGraph) and React with TypeScript, both on your list, though I have not built Node.js or Ruby backends. I learned Go and Java/Spring Boot through self-directed projects, so picking up a new stack is something I already do.}
+
+\lettercontent{A team that shares knowledge and tests ideas quickly is where I learn fastest, and I would welcome the chance to discuss the first tools I could build for you.}
+
+\begin{flushright}
+% No trailing \\ inside \closing{} - cover.cls appends its own \\, and a
+% doubled break triggers "! LaTeX Error: There's no line here to end."
+\closing{Kind regards,}
+
+\signature{Álvaro López Álvarez}
+\end{flushright}
+\end{document}

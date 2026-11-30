@@ -1,0 +1,150 @@
+%% Octopus Energy Spain - Software Engineer (internal tools & MVPs) - Álvaro López Álvarez
+%% Compile with: lualatex main_java_en.tex
+%% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
+
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{blue}
+
+% Force both first and last name AND section headings to render in moderncv
+% blue (color1). Default banking on lualatex+MiKTeX leaves these black, which
+% looks inconsistent with the rest of the blue accent scheme.
+\renewcommand*{\firstnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
+\renewcommand*{\lastnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\usepackage{needspace}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,
+    urlcolor=blue,
+    pdftitle={Álvaro López Álvarez - CV},
+    pdfpagemode=FullScreen,
+}
+\usepackage[scale=0.80]{geometry}
+\usepackage{import}
+\usepackage{eso-pic}
+
+% personal data
+\name{Álvaro}{López Álvarez}
+\address{Valencia, España}{}{}
+\phone[mobile]{+34 640764553}
+\email{alvaro.lopez.dev@gmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/alvarolopez-dev}{LinkedIn}, \href{https://github.com/alerone}{GitHub}, \href{https://alerone.github.io/portfolio}{Portfolio}}
+
+% moderncv's banking style (head variant 3) does not wire up \photo at all -
+% it is silently ignored. Overlay the photo directly instead, anchored to the
+% page corner so it is independent of the centered banking header layout.
+\AddToShipoutPictureFG{%
+  \ifnum\value{page}=1
+    \AtPageUpperLeft{%
+      \hspace*{\dimexpr\paperwidth-2.3cm-1.3cm\relax}%
+      \raisebox{\dimexpr-1.3cm-2.3cm\relax}{\fboxsep0pt\fboxrule0.6pt\fcolorbox{color1}{white}{\includegraphics[width=2.3cm]{photo}}}%
+    }%
+  \fi
+}
+
+\begin{document}
+
+\makecvtitle
+
+\vspace{-4pt}
+\begin{center}
+{\Large\bfseries\color{color1}Software Engineer \textbar{} Internal Tools \& MVPs}\\[3pt]
+{\normalsize\color{color2}Python \textbullet{} React \& TypeScript \textbullet{} APIs \textbullet{} SQL}
+\end{center}
+
+\vspace{2pt}
+\small{\textbf{Software engineer who turns team needs into working tools.} Built and maintained ITI's corporate Intranet (React, TypeScript), and prototyped an LLM agent in Python that answers data-access questions with validated, read-only SQL. Builds side projects end to end, from API integrations and PostgreSQL to deployed React frontends, including a chore tracker made for my own shared flat. Master's Degree in Computer Engineering (final grade 8.8/10), native Spanish and Catalan, certified B2 English, available immediately in Valencia.}
+
+\section{Core Competencies}
+\vspace{1pt}
+\begin{itemize}
+
+\item \textbf{Backend \& APIs}: Python (Flask, LangChain, LangGraph), Go, Java/Spring Boot, REST APIs, OAuth 2.0/JWT, third-party API integration (Google Drive API, Gemini API, OpenAI API), Docker
+
+\item \textbf{Frontend}: React, TypeScript/JavaScript, Vite, Tailwind CSS
+
+\item \textbf{Databases}: SQL, PostgreSQL, Firebase, Supabase
+
+\item \textbf{Automation \& AI Tooling}: LLM agents and RAG pipelines, GitHub Actions, agentic coding with Claude Code
+
+\item \textbf{Tools \& Practices}: Git, rapid prototyping, deployment on Vercel and Render, NeoVim
+
+\end{itemize}
+
+\section{Professional Experience}
+\vspace{3pt}
+\begin{itemize}
+
+\needspace{5\baselineskip}
+\item{\cventry{Feb 2026--Jun 2026}{R\&D Developer}{Instituto Tecnológico de Informática (ITI)}{Valencia, España}{}{\vspace{1pt}
+\begin{itemize}
+    \item Built a Python LangGraph agent that converts natural-language questions into validated, read-only SQL queries to resolve data-access policies over a PostgreSQL data-governance schema
+    \item Applied safety-conscious agentic design: schema/table selection, structured SQL generation, execution validation and retry-on-error
+    \item Implemented LLM-based improvements to a search engine
+    \item Worked within an application focused on management, governance, and sovereignty of industrial data
+\end{itemize}}}
+
+\vspace{3pt}
+
+\needspace{5\baselineskip}
+\item{\cventry{Feb 2024--Jun 2024}{Full-Stack Developer Intern}{Instituto Tecnológico de Informática (ITI)}{Valencia, España}{}{\vspace{1pt}
+\begin{itemize}
+    \item Developed and maintained the corporate personnel management application (Intranet), an internal business tool
+    \item Implemented new frontend features using React and TypeScript, improving internal usability
+    \item Contributed to backend development, ensuring smooth integration between services
+\end{itemize}}}
+
+\end{itemize}
+
+\section{Selected Projects}
+\vspace{1pt}
+\begin{itemize}
+
+\item \textbf{AIDucate} -- \textit{Go, Gin, PostgreSQL, React, TypeScript, Gemini API}: AI-powered SaaS platform generating personalized study plans and exercises. JWT-authenticated backend with PostgreSQL; React frontend on Vercel, backend on Render. \textit{(In progress)}
+
+\item \textbf{CleanApp} -- \textit{React 19, TypeScript, Vite, Firebase}: Gamified household chore tracker for roommates, built to solve a real shared-flat problem. Realtime database and auth, algorithmic task rotation, points and leaderboard.
+
+\item \textbf{OAuth RSE} -- \textit{Python, Flask, Docker, Google Drive API}: Task manager implementing the OAuth 2.0 Authorization Code flow with Google Drive API integration.
+
+\item \textbf{RAG Course} -- \textit{Python, FAISS, LangChain, OpenAI API}: End-to-end Retrieval-Augmented Generation pipeline built from scratch with Sentence-Transformers embeddings.
+
+\item \textbf{FaaS with Golang} -- \textit{Go, Docker, NATS JetStream, Apache APISIX}: Distributed Function-as-a-Service platform with Docker-image workers, JWT auth and rate limiting at the gateway.
+
+\end{itemize}
+
+\section{Education}
+\vspace{1pt}
+\begin{itemize}
+
+\needspace{5\baselineskip}
+\item{\cventry{2024--2026}{Master's Degree in Computer Engineering (MUIINF)}{Polytechnic University of Valencia (UPV)}{Valencia, España}{}{\vspace{1pt}
+Completed (Sep 2026), final grade 8.8/10. Topics: distributed systems, high-performance computing, cybersecurity, embedded systems.
+}}
+
+\vspace{3pt}
+
+\needspace{5\baselineskip}
+\item{\cventry{2020--2024}{Grado (BSc) in Ingeniería Informática, Software Engineering track}{Polytechnic University of Valencia (UPV)}{Valencia, España}{}{\vspace{1pt}
+GPA: 8.88/10. Thesis (TFG): ``ValenMove -- Unified Public Transport App'' (grade 9/10).
+}}
+
+\end{itemize}
+
+\section{Languages}
+\vspace{1pt}
+\begin{itemize}
+\item Spanish (native), Catalan (native), English (certified B2, confident conversational).
+\end{itemize}
+
+\section{References}
+\vspace{1pt}
+\begin{itemize}
+\item{Available upon request.}
+\end{itemize}
+
+\end{document}

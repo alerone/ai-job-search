@@ -1,0 +1,5 @@
+tmux send-keys "claude" C-m
+tmux new-window -n "test"
+tmux select-window -t 0
+
+

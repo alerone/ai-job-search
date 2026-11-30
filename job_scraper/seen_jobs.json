@@ -935,6 +935,278 @@
       "status": "skipped",
       "skip_reason": "Not a real targetable opening. Hire Feed is a job aggregator ('a QuikHire product'), not the employer; client undisclosed. Identical posting duplicated as 'European Union' (4456359006) and 'EMEA' (4455576091). Stated pay $180-250K/yr for a new grad is far above Spain market (~EUR20-30K junior). HQ listed Menlo Park CA but website hirefeed.co.in. Generic requirements, no named contact. Matches documented LinkedIn job-scam patterns.",
       "skip_date": "2026-09-09"
+    },
+    "landra|fullstack developer": {
+      "title": "Fullstack Developer (React + Java/Spring Boot, 100% remote)",
+      "company": "LANDRA",
+      "url": "(aggregator only)",
+      "first_seen": "2026-10-11",
+      "fit": "medium",
+      "status": "new"
+    },
+    "https://es.linkedin.com/jobs/view/optimization-forecasting-engineer-at-imperia-scm-4476176747": {
+      "title": "Optimization & Forecasting Engineer",
+      "company": "Imperia SCM",
+      "url": "https://es.linkedin.com/jobs/view/optimization-forecasting-engineer-at-imperia-scm-4476176747",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
+    },
+    "https://es.linkedin.com/jobs/view/ingeniera-o-de-visi%C3%B3n-artificial-deep-learning-e-ia-aplicada-at-ainia-4438702974": {
+      "title": "Ingeniera/o de Visión artificial, Deep learning e IA aplicada",
+      "company": "AINIA",
+      "url": "https://es.linkedin.com/jobs/view/ingeniera-o-de-visi%C3%B3n-artificial-deep-learning-e-ia-aplicada-at-ainia-4438702974",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
+    },
+    "https://es.linkedin.com/jobs/view/ai-engineer-intern-at-erni-4475573334": {
+      "title": "AI Engineer Intern",
+      "company": "ERNI",
+      "url": "https://es.linkedin.com/jobs/view/ai-engineer-intern-at-erni-4475573334",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
+    },
+    "https://es.linkedin.com/jobs/view/power-bi-ai-automation-specialist-at-robert-walters-4477405218": {
+      "title": "Power BI & AI Automation Specialist",
+      "company": "Robert Walters",
+      "url": "https://es.linkedin.com/jobs/view/power-bi-ai-automation-specialist-at-robert-walters-4477405218",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
+    },
+    "https://es.linkedin.com/jobs/view/pr%C3%A1cticas-en-ia-aplicada-a-la-ingenier%C3%ADa-de-software-at-capgemini-4474120464": {
+      "title": "Prácticas en IA aplicada a la Ingeniería de Software",
+      "company": "Capgemini",
+      "url": "https://es.linkedin.com/jobs/view/pr%C3%A1cticas-en-ia-aplicada-a-la-ingenier%C3%ADa-de-software-at-capgemini-4474120464",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
+    },
+    "https://es.linkedin.com/jobs/view/fy27-electronic-engineering-graduate-opportunities-at-analog-devices-4473695582": {
+      "title": "FY27 Electronic Engineering Graduate Opportunities",
+      "company": "Analog Devices",
+      "url": "https://es.linkedin.com/jobs/view/fy27-electronic-engineering-graduate-opportunities-at-analog-devices-4473695582",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
+    },
+    "https://es.linkedin.com/jobs/view/software-engineer-ai-training-at-alignerr-4475520452": {
+      "title": "Software Engineer (AI Training)",
+      "company": "Alignerr",
+      "url": "https://es.linkedin.com/jobs/view/software-engineer-ai-training-at-alignerr-4475520452",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
+    },
+    "https://es.linkedin.com/jobs/view/consultor-a-de-inteligencia-artificial-at-nunsys-4471268880": {
+      "title": "Consultor/a de Inteligencia Artificial",
+      "company": "NUNSYS",
+      "url": "https://es.linkedin.com/jobs/view/consultor-a-de-inteligencia-artificial-at-nunsys-4471268880",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
+    },
+    "https://es.linkedin.com/jobs/view/machine-learning-engineer-governance-ml-platform-at-edb-4474327248": {
+      "title": "Machine Learning Engineer (Governance ML Platform)",
+      "company": "EDB",
+      "url": "https://es.linkedin.com/jobs/view/machine-learning-engineer-governance-ml-platform-at-edb-4474327248",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
+    },
+    "https://es.linkedin.com/jobs/view/application-development-and-innovation-intern-at-unicc-4474956993": {
+      "title": "Application Development and Innovation Intern",
+      "company": "UNICC",
+      "url": "https://es.linkedin.com/jobs/view/application-development-and-innovation-intern-at-unicc-4474956993",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
+    },
+    "https://es.linkedin.com/jobs/view/t%C3%A9cnico-a-integraciones-api-at-mercadona-4471751439": {
+      "title": "Técnico/a Integraciones API",
+      "company": "Mercadona",
+      "url": "https://es.linkedin.com/jobs/view/t%C3%A9cnico-a-integraciones-api-at-mercadona-4471751439",
+      "first_seen": "2026-10-11",
+      "fit": "medium",
+      "status": "new"
+    },
+    "https://es.linkedin.com/jobs/view/programador-a-java-at-centro-tecnol%C3%B3gico-del-notariado-4276934339": {
+      "title": "Programador/a Java",
+      "company": "Centro Tecnológico del Notariado",
+      "url": "https://es.linkedin.com/jobs/view/programador-a-java-at-centro-tecnol%C3%B3gico-del-notariado-4276934339",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "new"
+    },
+    "https://es.linkedin.com/jobs/view/backend-developer-m-f-d-mobility-business-at-siemens-4464157964": {
+      "title": "Backend Developer (m/f/d) Mobility Business",
+      "company": "Siemens",
+      "url": "https://es.linkedin.com/jobs/view/backend-developer-m-f-d-mobility-business-at-siemens-4464157964",
+      "first_seen": "2026-10-11",
+      "fit": "medium",
+      "status": "new"
+    },
+    "https://es.linkedin.com/jobs/view/sailpoint-identityiq-iiq-developer-%E2%80%93-iga-at-ntt-data-europe-latam-4476271988": {
+      "title": "SailPoint IdentityIQ (IIQ) Developer – IGA",
+      "company": "NTT DATA Europe & Latam",
+      "url": "https://es.linkedin.com/jobs/view/sailpoint-identityiq-iiq-developer-%E2%80%93-iga-at-ntt-data-europe-latam-4476271988",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
+    },
+    "https://es.linkedin.com/jobs/view/senior-software-engineer-at-odos-tech-4475543849": {
+      "title": "Senior Software Engineer",
+      "company": "ODOS Tech",
+      "url": "https://es.linkedin.com/jobs/view/senior-software-engineer-at-odos-tech-4475543849",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
+    },
+    "https://es.linkedin.com/jobs/view/application-security-analyst-at-worldwiders-recruitment-4476783764": {
+      "title": "Application Security Analyst",
+      "company": "Worldwiders Recruitment",
+      "url": "https://es.linkedin.com/jobs/view/application-security-analyst-at-worldwiders-recruitment-4476783764",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
+    },
+    "https://es.linkedin.com/jobs/view/software-engineer-at-octopus-energy-4474597877": {
+      "title": "Software Engineer",
+      "company": "Octopus Energy",
+      "url": "https://es.linkedin.com/jobs/view/software-engineer-at-octopus-energy-4474597877",
+      "first_seen": "2026-10-11",
+      "fit": "high",
+      "status": "evaluated"
+    },
+    "https://es.linkedin.com/jobs/view/desarrollador-junior-backend-frontend-con-conocimientos-en-c%23-y-google-cloud-at-visia-solutions-4472978439": {
+      "title": "\"Desarrollador Junior Backend/Frontend con Conocimientos en C# y Google Cloud\"",
+      "company": "Visia Solutions",
+      "url": "https://es.linkedin.com/jobs/view/desarrollador-junior-backend-frontend-con-conocimientos-en-c%23-y-google-cloud-at-visia-solutions-4472978439",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
+    },
+    "https://es.linkedin.com/jobs/view/mid-ios-engineer-business-banking-at-dkb-code-factory-gmbh-4466697819": {
+      "title": "Mid iOS Engineer (Business Banking)",
+      "company": "DKB Code Factory GmbH",
+      "url": "https://es.linkedin.com/jobs/view/mid-ios-engineer-business-banking-at-dkb-code-factory-gmbh-4466697819",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
+    },
+    "https://es.linkedin.com/jobs/view/process-automation-developer-python-aws-at-otto-group-one-o-4470887246": {
+      "title": "Process Automation Developer (Python/AWS)",
+      "company": "Otto Group one.O",
+      "url": "https://es.linkedin.com/jobs/view/process-automation-developer-python-aws-at-otto-group-one-o-4470887246",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "new"
+    },
+    "https://es.linkedin.com/jobs/view/control-centers-engineer-rail-signalling-at-siemens-4447162203": {
+      "title": "Control Centers Engineer rail signalling",
+      "company": "Siemens",
+      "url": "https://es.linkedin.com/jobs/view/control-centers-engineer-rail-signalling-at-siemens-4447162203",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
+    },
+    "https://es.linkedin.com/jobs/view/programador-full-stack-at-ploot-4473447317": {
+      "title": "Programador full stack",
+      "company": "Ploot",
+      "url": "https://es.linkedin.com/jobs/view/programador-full-stack-at-ploot-4473447317",
+      "first_seen": "2026-10-11",
+      "fit": "medium",
+      "status": "new"
+    },
+    "https://es.linkedin.com/jobs/view/t%C3%A9cnico-a-de-desarrollo-at-improving-logistics-consulting-sl-4474019964": {
+      "title": "Técnico/a de Desarrollo",
+      "company": "Improving Logistics & Consulting SL",
+      "url": "https://es.linkedin.com/jobs/view/t%C3%A9cnico-a-de-desarrollo-at-improving-logistics-consulting-sl-4474019964",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "new"
+    },
+    "https://es.linkedin.com/jobs/view/senior-backend-developer-at-isagri-4476778232": {
+      "title": "Senior-Backend Developer",
+      "company": "ISAGRI",
+      "url": "https://es.linkedin.com/jobs/view/senior-backend-developer-at-isagri-4476778232",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
+    },
+    "https://es.linkedin.com/jobs/view/lead-software-engineer-at-confluence-4449762459": {
+      "title": "Lead Software Engineer",
+      "company": "Confluence",
+      "url": "https://es.linkedin.com/jobs/view/lead-software-engineer-at-confluence-4449762459",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
+    },
+    "https://es.linkedin.com/jobs/view/senior-software-engineer-ebury-web-platform-at-ebury-4445968996": {
+      "title": "Senior Software Engineer (Ebury Web Platform)",
+      "company": "Ebury",
+      "url": "https://es.linkedin.com/jobs/view/senior-software-engineer-ebury-web-platform-at-ebury-4445968996",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
+    },
+    "https://es.linkedin.com/jobs/view/developer-data-analyst-at-construcciones-hispano-germanas-sa-4471757612": {
+      "title": "Developer & Data Analyst",
+      "company": "CONSTRUCCIONES HISPANO GERMANAS SA",
+      "url": "https://es.linkedin.com/jobs/view/developer-data-analyst-at-construcciones-hispano-germanas-sa-4471757612",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
+    },
+    "https://es.linkedin.com/jobs/view/ingenier%40-de-software-y-en-sistemas-de-comunicaciones-embarcados-at-doss2-4474248840": {
+      "title": "INGENIER@ DE SOFTWARE Y EN SISTEMAS DE COMUNICACIONES EMBARCADOS.",
+      "company": "DOSS2",
+      "url": "https://es.linkedin.com/jobs/view/ingenier%40-de-software-y-en-sistemas-de-comunicaciones-embarcados-at-doss2-4474248840",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
+    },
+    "https://es.linkedin.com/jobs/view/backend-php-engineer-at-airalo-4456037058": {
+      "title": "Backend/PHP Engineer",
+      "company": "Airalo",
+      "url": "https://es.linkedin.com/jobs/view/backend-php-engineer-at-airalo-4456037058",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "new"
+    },
+    "https://es.linkedin.com/jobs/view/ai-softwareentwickler-openstack-service-engineer-m-w-d-at-deutsche-telekom-4477155111": {
+      "title": "AI Softwareentwickler / OpenStack Service Engineer (m/w/d)",
+      "company": "Deutsche Telekom",
+      "url": "https://es.linkedin.com/jobs/view/ai-softwareentwickler-openstack-service-engineer-m-w-d-at-deutsche-telekom-4477155111",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
+    },
+    "https://es.linkedin.com/jobs/view/ai-swe-agentic-sdlc-workflow-engineer-mf-d-at-t-systems-iberia-4473157176": {
+      "title": "AI SWE / Agentic SDLC Workflow Engineer (mf/d/)",
+      "company": "T-Systems Iberia",
+      "url": "https://es.linkedin.com/jobs/view/ai-swe-agentic-sdlc-workflow-engineer-mf-d-at-t-systems-iberia-4473157176",
+      "first_seen": "2026-10-11",
+      "fit": "medium",
+      "status": "new"
+    },
+    "https://es.linkedin.com/jobs/view/software-engineer-c-developer-pgd-at-edb-4474315594": {
+      "title": "Software Engineer/C Developer-PGD",
+      "company": "EDB",
+      "url": "https://es.linkedin.com/jobs/view/software-engineer-c-developer-pgd-at-edb-4474315594",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
+    },
+    "https://es.linkedin.com/jobs/view/senior-search-backend-engineer-at-commercetools-4465322864": {
+      "title": "Senior Search Backend Engineer",
+      "company": "commercetools",
+      "url": "https://es.linkedin.com/jobs/view/senior-search-backend-engineer-at-commercetools-4465322864",
+      "first_seen": "2026-10-11",
+      "fit": "low",
+      "status": "skipped"
     }
   }
 }
