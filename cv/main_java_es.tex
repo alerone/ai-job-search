@@ -64,7 +64,7 @@
 % ============================================================
 
 \vspace{2pt}
-\small{\textbf{Ingeniero de software especializado en el ecosistema Java}, centrado en construir APIs REST y backends con una arquitectura limpia, desacoplada y testeable. Actualmente profundizando en la arquitectura hexagonal (puertos y adaptadores) con Spring Boot, con un dominio independiente del framework, y en patrones de diseño arquitectónico. Experiencia práctica con Spring Boot 4.1: APIs REST con JPA y Jakarta Validation, pruebas de integración con Testcontainers y microservicios orientados a eventos con Kafka (patrón outbox, dead-letter topics, procesamiento idempotente). También domino Golang, TypeScript y React, con experiencia profesional de I+D desarrollando agentes basados en LLM en el ITI. Máster en Ingeniería Informática (nota final 8,8/10) e inglés B2 certificado.}
+\small{\textbf{Ingeniero de software especializado en el ecosistema Java}, centrado en construir APIs REST y backends con una arquitectura limpia, desacoplada y testeable. He construido un sistema con arquitectura hexagonal que evoluciona de monolito a microservicios con Spring Boot (puertos y adaptadores, dominio independiente del framework, reglas de arquitectura verificadas con ArchUnit) y he aplicado patrones de diseño GoF en una base de código Java. Experiencia práctica con Spring Boot 4.1: APIs REST con JPA y Jakarta Validation, llamadas resilientes con Resilience4j, servicios protegidos con JWT, pruebas de integración con Testcontainers y microservicios orientados a eventos con Kafka (patrón outbox, dead-letter topics, procesamiento idempotente). También domino Golang, TypeScript y React, con experiencia profesional de I+D desarrollando agentes basados en LLM en el ITI. Máster en Ingeniería Informática (nota final 8,8/10) e inglés B2 certificado.}
 
 % ============================================================
 %     COMPETENCIAS CLAVE
@@ -76,7 +76,7 @@
 
 \item \textbf{Backend Java}: Java, Spring Boot 4.1, Spring Data JPA, Jakarta Validation, APIs REST, DTOs/mappers, gestión centralizada de errores, JUnit, Testcontainers
 
-\item \textbf{Arquitectura}: Arquitectura hexagonal (puertos y adaptadores), dominio independiente del framework, patrones de diseño arquitectónico, microservicios orientados a eventos
+\item \textbf{Arquitectura}: Arquitectura hexagonal (puertos y adaptadores), ArchUnit, dominio independiente del framework, patrones de diseño GoF, microservicios (API gateway, Config Server, Resilience4j)
 
 \item \textbf{Mensajería e Infraestructura}: Apache Kafka, MQTT, NATS, patrón outbox, dead-letter topics, consumidores idempotentes, Docker, Docker Compose, Apache APISIX, PostgreSQL
 
@@ -123,11 +123,12 @@
 %     FORMACIÓN CONTINUA
 % ============================================================
 
+\enlargethispage{4\baselineskip}
 \section{Formación Continua}
 \vspace{1pt}
 \begin{itemize}
-\item \textbf{Arquitectura Hexagonal en Java con Spring Boot} -- autoformación (en curso): puertos y adaptadores, dominio independiente del framework, adaptadores con Spring Boot.
-\item \textbf{Patrones de Diseño Arquitectónico} -- autoformación (en curso): patrones de arquitectura de software y sus compromisos.
+\item \textbf{Arquitectura Hexagonal en Java con Spring Boot} -- autoformación, completada (oct 2026): puertos y adaptadores, Gradle multi-módulo, microservicios.
+\item \textbf{Patrones de Diseño en Java} -- autoformación (oct--nov 2026): patrones GoF aplicados mediante ejercicios y un proyecto práctico.
 \end{itemize}
 
 % ============================================================
@@ -137,6 +138,10 @@
 \section{Proyectos Java Destacados}
 \vspace{1pt}
 \begin{itemize}
+
+\item \textbf{GuildBoard: de Arquitectura Hexagonal a Microservicios} (\href{https://github.com/alerone/learning-hex-architecture-v2}{GitHub}) -- \textit{Java 21, Spring Boot 4.1, Kafka, PostgreSQL, Docker Compose}: Sistema de tablón de misiones que evoluciona de monolito hexagonal a microservicios. Módulos Gradle por servicio (domain, application, adapters, bootstrap) con tests ArchUnit que fuerzan las reglas de dependencia; reintentos y circuit breaker con Resilience4j; eventos Kafka con dead-letter topics y consumidores idempotentes; migraciones Flyway; API gateway, Config Server y seguridad JWT; trazas con Actuator y Zipkin.
+
+\item \textbf{Emberdeep: Patrones de Diseño en Java} (\href{https://github.com/alerone/game-design-patterns}{GitHub}) -- \textit{Java, Gradle, JUnit}: RPG de mazmorras por consola que aplica patrones GoF: Strategy, Factory, Builder, Prototype, Flyweight, Decorator, Command, Memento, Observer, Bridge y Mediator.
 
 \item \textbf{English Learning API} -- \textit{Java, Spring Boot, Spring Data JPA, Jakarta Validation}: API REST para practicar phrasal verbs y collocations en inglés. Entidades JPA, DTOs y mappers, validación de peticiones, gestión centralizada de errores y retos de práctica aleatorios con seguimiento de intentos.
 

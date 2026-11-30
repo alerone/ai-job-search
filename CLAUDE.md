@@ -45,9 +45,9 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 ### Technical Skills
 - **Primary:** Golang, Java (Spring Boot), TypeScript/JavaScript, React
 - **Secondary:** Kotlin, Python, SQL, GDScript, C
-- *Positioning note (Oct 2026): Java/Spring Boot is being actively deepened (hexagonal architecture, architectural patterns) - give it prominence alongside Go in backend-focused applications.*
-- **Domain:** Backend development, distributed systems, containerization, compilers/interpreters, network protocols, event-driven microservices, LLM/RAG/agentic AI tooling
-- **Software:** Docker, Git, GitHub Actions, PostgreSQL, NATS, Apache APISIX, Kafka, Spring Boot, Firebase, Supabase, Vercel, Render, Android Studio, NeoVim, OAuth 2.0/JWT
+- *Positioning note (Nov 2026): Java/Spring Boot has been actively deepened (completed a hexagonal-architecture-to-microservices project, GuildBoard, and a GoF design-patterns project, Emberdeep) - give it prominence alongside Go in backend-focused applications.*
+- **Domain:** Backend development, distributed systems, containerization, compilers/interpreters, network protocols, event-driven microservices, hexagonal architecture, design patterns, LLM/RAG/agentic AI tooling
+- **Software:** Docker, Git, GitHub Actions, PostgreSQL, NATS, Apache APISIX, Kafka, Spring Boot, Resilience4j, ArchUnit, Zipkin, Firebase, Supabase, Vercel, Render, Android Studio, NeoVim, OAuth 2.0/JWT
 
 ### Certifications
 <!-- List relevant certifications with dates -->

@@ -64,7 +64,7 @@
 % ============================================================
 
 \vspace{2pt}
-\small{\textbf{Software engineer specializing in the Java ecosystem}, building REST APIs and backends with clean, decoupled, testable architecture. Currently deepening hexagonal architecture (ports \& adapters) with Spring Boot, with a framework-independent domain, along with architectural design patterns. Hands-on Spring Boot 4.1 work includes REST APIs with JPA and Jakarta Validation, integration testing with Testcontainers, and Kafka-based event-driven microservices (outbox pattern, dead-letter topics, idempotent processing). Also proficient in Golang, TypeScript and React, with professional R\&D experience building LLM-based agents at ITI. Master's Degree in Computer Engineering (final grade 8.8/10) and certified B2 English.}
+\small{\textbf{Software engineer specializing in the Java ecosystem}, building REST APIs and backends with clean, decoupled, testable architecture. Built a hexagonal-architecture system that evolves from a monolith into Spring Boot microservices (ports \& adapters, framework-independent domain, architecture rules enforced by ArchUnit), and applied GoF design patterns in a Java codebase. Hands-on Spring Boot 4.1 work includes REST APIs with JPA and Jakarta Validation, resilient service calls with Resilience4j, JWT-secured services, integration testing with Testcontainers, and Kafka-based event-driven microservices (outbox pattern, dead-letter topics, idempotent processing). Also proficient in Golang, TypeScript and React, with professional R\&D experience building LLM-based agents at ITI. Master's Degree in Computer Engineering (final grade 8.8/10) and certified B2 English.}
 
 % ============================================================
 %     CORE COMPETENCIES
@@ -76,7 +76,7 @@
 
 \item \textbf{Java Backend}: Java, Spring Boot 4.1, Spring Data JPA, Jakarta Validation, REST APIs, DTOs/mappers, centralized error handling, JUnit, Testcontainers
 
-\item \textbf{Architecture}: Hexagonal architecture (ports \& adapters), framework-independent domain, architectural design patterns, event-driven microservices
+\item \textbf{Architecture}: Hexagonal architecture (ports \& adapters), ArchUnit, framework-independent domain, GoF design patterns, microservices (API gateway, Config Server, Resilience4j)
 
 \item \textbf{Messaging \& Infrastructure}: Apache Kafka, MQTT, NATS, outbox pattern, dead-letter topics, idempotent consumers, Docker, Docker Compose, Apache APISIX, PostgreSQL
 
@@ -126,8 +126,8 @@
 \section{Continuous Learning}
 \vspace{1pt}
 \begin{itemize}
-\item \textbf{Hexagonal Architecture in Java with Spring Boot} -- self-study (in progress): ports \& adapters, framework-independent domain, Spring Boot adapters.
-\item \textbf{Architectural Design Patterns} -- self-study (in progress): software architecture patterns and their trade-offs.
+\item \textbf{Hexagonal Architecture in Java with Spring Boot} -- self-study, completed (Oct 2026): ports \& adapters, multi-module Gradle, microservices.
+\item \textbf{Design Patterns in Java} -- self-study (Oct--Nov 2026): GoF patterns applied through exercises and a hands-on project.
 \end{itemize}
 
 % ============================================================
@@ -137,6 +137,10 @@
 \section{Selected Java Projects}
 \vspace{1pt}
 \begin{itemize}
+
+\item \textbf{GuildBoard: Hexagonal Architecture to Microservices} (\href{https://github.com/alerone/learning-hex-architecture-v2}{GitHub}) -- \textit{Java 21, Spring Boot 4.1, Kafka, PostgreSQL, Docker Compose}: Quest-board system evolved from a hexagonal monolith into microservices. Per-service Gradle modules (domain, application, adapters, bootstrap) with ArchUnit tests enforcing dependency rules; Resilience4j retries and circuit breaker; Kafka events with dead-letter topics and idempotent consumers; Flyway migrations; API gateway, Config Server and JWT security; Actuator and Zipkin tracing.
+
+\item \textbf{Emberdeep: Design Patterns in Java} (\href{https://github.com/alerone/game-design-patterns}{GitHub}) -- \textit{Java, Gradle, JUnit}: Console dungeon-crawler RPG applying GoF patterns: Strategy, Factory, Builder, Prototype, Flyweight, Decorator, Command, Memento, Observer, Bridge and Mediator.
 
 \item \textbf{English Learning API} -- \textit{Java, Spring Boot, Spring Data JPA, Jakarta Validation}: REST API for practicing English phrasal verbs and collocations. JPA entities, DTOs and mappers, request validation, centralized error handling, and randomized practice challenges with attempt tracking.
 
